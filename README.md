@@ -13,7 +13,7 @@ One row per U.S. county (and New England town group) with HUD's **FY2027 Fair Ma
 - Rows: 3,268 (3,229 counties; 39 extra New England town groups)
 - File: `us-fair-market-rents-fy2027-by-county.csv` (UTF-8, comma-separated)
 - Maintainer: RentLimit, https://rentlimit.com (same figures as the website)
-- Built: 2026-11-07
+- Built: 2026-12-27
 
 ## Why this dataset
 
@@ -35,6 +35,7 @@ The underlying government data is public domain. This compilation is licensed **
 
 ## Notes
 
+- In 12 FMR areas HUD keeps the FY2026 rents in effect while a new rent survey is pending. There the fmr2027 columns hold the rents in effect, and `fmr_fy_in_effect` is 2026. Source: https://www.huduser.gov/portal/datasets/fmr/fmr2027/Reevaluation-Requests-FY27-FMRs.pdf
 - FMRs are gross rents (rent + tenant-paid utilities except phone, cable, internet), set at the 40th percentile of recent-mover rents for standard units. They are not a legal rent cap.
 - Housing authorities set voucher payment standards at 90–110% of the FMR (or of ZIP-level Small Area FMRs where required).
 - ACS figures are survey estimates; use the margin-of-error columns. Rent burden shares are empty for counties with fewer than 100 renter households.
@@ -62,6 +63,7 @@ The underlying government data is public domain. This compilation is licensed **
 | `fmr2026_2br` | HUD FY2026 Fair Market Rent (revised file), 2 bedroom |
 | `fmr2026_3br` | HUD FY2026 Fair Market Rent (revised file), 3 bedroom |
 | `fmr2026_4br` | HUD FY2026 Fair Market Rent (revised file), 4 bedroom |
+| `fmr_fy_in_effect` | Fiscal year of the values in the fmr2027 columns: 2027, or 2026 where HUD keeps the FY2026 rents in effect (HUD reevaluation list) |
 | `il2026_median_family_income` | HUD FY2026 area median family income (USD/year) |
 | `il2026_low_80pct_1p` | HUD FY2026 low-income limit (80%), household of 1 |
 | `il2026_low_80pct_2p` | HUD FY2026 low-income limit (80%), household of 2 |
